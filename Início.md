@@ -1,10 +1,13 @@
 # 1 - Plataforma de Gestão 
 
-## 1.1 - Objetivo
+## 1.1 - Equipe 
+Todos os métodos foram desenvolvidos pelos participantes Andre Silva de Oliveira, José Ricardo Pereira Junior, Kyara Cardozo Campos do projeto If Black, Then Code! da Gama Academy e da IBM
+
+## 1.2 - Objetivo
 Criação de um sistema para a loja  <b>Tudo de Bom</b> que precisa gerencias as transações. O sistema deve permitir cadastro de novos clientes, incluindo dados pessoais, dados para contato e controle de estoque.
 
 
-## 1.2 Documentação
+## 1.3 Documentação
 
 <table>
     <thead>
