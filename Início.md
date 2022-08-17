@@ -1,6 +1,6 @@
 # 1 - Plataforma de Gestão 
 
-## 1.1 - Objetivos
+## 1.1 - Objetivo
 Criação de um sistema para a loja  <b>Tudo de Bom</b> que precisa gerencias as transações. O sistema deve permitir cadastro de novos clientes, incluindo dados pessoais, dados para contato e controle de estoque.
 
 
